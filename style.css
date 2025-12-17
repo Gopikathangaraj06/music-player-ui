@@ -1,0 +1,126 @@
+/* =======================
+   BASIC RESET
+   ======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =======================
+   BODY + BACKGROUND
+   ======================= */
+body {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Background image with dark overlay */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("images/bg.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* =======================
+   MUSIC CARD CONTAINER
+   ======================= */
+.music-card {
+  width: 320px;
+  padding: 25px;
+
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 20px;
+
+  text-align: center;
+}
+
+/* =======================
+   ALBUM IMAGE
+   ======================= */
+.album {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+/* =======================
+   SONG TEXT
+   ======================= */
+.song {
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+}
+
+.artist {
+  font-size: 0.9rem;
+  color: #cccccc;
+  margin-bottom: 25px;
+}
+
+/* =======================
+   PLAY BUTTON
+   ======================= */
+.play-btn {
+  width: 70px;
+  height: 70px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: auto;
+
+  background: #1db954;
+  color: black;
+
+  border: none;
+  border-radius: 50%;
+
+  font-size: 26px;
+  cursor: pointer;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+.play-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(29, 185, 84, 0.6);
+}
+
+/* Click effect */
+.play-btn:active {
+  transform: scale(1.05);
+}
+
+/* =======================
+   RESPONSIVE (MOBILE)
+   ======================= */
+@media (max-width: 480px) {
+  .music-card {
+    width: 90%;
+    padding: 22px;
+  }
+
+  .song {
+    font-size: 1.2rem;
+  }
+
+  .artist {
+    font-size: 0.85rem;
+  }
+
+  .play-btn {
+    width: 60px;
+    height: 60px;
+    font-size: 22px;
+  }
+}
